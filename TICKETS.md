@@ -1,6 +1,6 @@
 # Engineering tickets · UniConnected
 
-[Case study](README.md)
+[Project reflection](README.md)
 
 The UNIC identifiers come from the original team tracker. The contribution notes identify which parts I implemented and how the team delivered them. The acceptance scenarios are suitable for a synthetic walkthrough.
 

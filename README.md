@@ -1,10 +1,6 @@
-# UniConnected
+# UniConnected — Engineering Reflection
 
-University of Melbourne · COMP90082 client-sponsored team capstone
-
-> **Confidentiality**
->
-> This is a client-sponsored team capstone. The team source repository, private coursework material, client assets and participant data are private.
+I worked on UniConnected as part of a client-sponsored COMP90082 team capstone at the University of Melbourne. The team’s source repository is private, so this reflection focuses on my contributions to messaging, matching and recommendations, including how we turned client feedback into concrete acceptance decisions.
 
 [Engineering tickets](TICKETS.md)
 
